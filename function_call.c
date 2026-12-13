@@ -11,7 +11,6 @@ int main(void)
     return 0;
 }
 
-
 //  Type 2: Without Arguments But With Return Value
 #include <stdio.h>
 int get_fixed_number(void)
