@@ -12,6 +12,7 @@ int main() {
 
 }
 
+
 //1D Array
 #include <stdio.h>
 int main() {
@@ -30,7 +31,7 @@ int main() {
 }
 
 
-// Additional
+// Additional example
 #include <stdio.h>
 
 int main() {
